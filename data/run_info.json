@@ -1,0 +1,80 @@
+{
+  "python": "3.10.21",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.3",
+  "sklearn": "1.7.2",
+  "statsmodels": "0.15.0",
+  "cellpose": "4.2.1.1",
+  "random_state": 0,
+  "features": [
+    "area_rel",
+    "dna_rel",
+    "dna_relmx",
+    "circ",
+    "solidity",
+    "eccentricity",
+    "extent",
+    "aspect",
+    "bf_contrast",
+    "bf_range",
+    "bf_core_mean",
+    "mscore"
+  ],
+  "pixel_um": 0.32,
+  "thresholds": {
+    "HCT116": 0.3531884784500767,
+    "HT29": 0.44133885841204956
+  },
+  "primary_models": {
+    "HCT116": "HCT116 labels",
+    "HT29": "pooled HCT116 + HT29 labels"
+  },
+  "labels": {
+    "used": "blinded round 2",
+    "n_labelled": {
+      "HCT116": 1310,
+      "HT29": 643
+    },
+    "n_training": {
+      "HCT116": 765,
+      "HT29": 221
+    },
+    "kappa_mito_vs_inter": 0.9798610233733418,
+    "kappa_3group": 0.6448921078064339,
+    "kappa_7class": 0.5898889676352468,
+    "adoption_rule": {
+      "kappa_min": 0.8,
+      "max_shift_pts": 5.0
+    }
+  },
+  "pair_review": {
+    "HCT116": {
+      "candidates": 74,
+      "verified": 56
+    },
+    "HT29": {
+      "candidates": 24,
+      "verified": 8
+    }
+  },
+  "pair_criteria": {
+    "min_mscore": 5.0,
+    "max_dist_factor": 1.5,
+    "area_ratio_min": 0.6,
+    "int_ratio_min": 0.7,
+    "max_area_rel": 0.85,
+    "min_dna_rel": 1.15
+  },
+  "filter_criteria": {
+    "small_abs": 0.1,
+    "small_cond": 0.3,
+    "big": 3.0,
+    "solidity_min": 0.85,
+    "dna_rel_min": 0.8
+  },
+  "counting_units": {
+    "HCT116": 38668,
+    "HT29": 27134
+  }
+}
