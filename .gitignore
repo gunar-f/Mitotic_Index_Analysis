@@ -1,0 +1,24 @@
+# raw images and large regenerable tables
+*.tif
+*.tiff
+image_processed/
+data/nuclei_all.*
+data/nuclei_raw*
+data/nuclei_redo_raw.*
+data/nuclei_paired_all.*
+data/train_*.csv
+data/archive_round1/
+*_UNFILTERED_backup.parquet
+
+# QC galleries created by interactive cells
+qc/
+
+# office and presentation files (manuscript, slides)
+*.pptx
+*.docx
+
+# notebook and system files
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
