@@ -50,8 +50,8 @@ jupyter lab Mitotic_index_analysis.ipynb    # Kernel > Restart & Run All
 All candidate objects were scored twice by one observer: round 1 unblinded,
 round 2 blinded and in random order. Round 2 is used for all results; round 1
 is used only in a sensitivity analysis. The label files are the authoritative
-record. `data/nuclei_paired.parquet` is a frozen table: the HCT116 labels refer
-to its object IDs, so HCT116 must not be re-segmented.
+record. `data/nuclei_paired.parquet` is the HCT116 subset of the original 
+object table.
 
 ## Data
 - Raw images: Zenodo, DOI `10.5281/zenodo.XXXXXXX` (to be added)
