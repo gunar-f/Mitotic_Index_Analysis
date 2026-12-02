@@ -40,6 +40,7 @@ jupyter lab Mitotic_index_analysis.ipynb    # Kernel > Restart & Run All
 | Path | Content |
 |---|---|
 | `Mitotic_index_analysis.ipynb` | full analysis |
+| `labelling_tools.py` | interactive labelling tool (documents the protocol) |
 | `data/` | inputs and result tables, described in `data/README.md` |
 | `data/plot_data/` | tidy tables behind every figure panel |
 | `figures/` | final figures |
