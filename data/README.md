@@ -1,6 +1,6 @@
 # data/
 
-## Inputs (required to rerun without raw images)
+## Inputs (required to rerun without processed images (EDF projections))
 | File | Content |
 |---|---|
 | `labels_HCT116.csv`, `labels_HT29.csv` | blinded (round-2) hand labels, one row per candidate object |
@@ -12,7 +12,7 @@
 | `hct116_verified_pairs.json`, `ht29_verified_pairs.json` | blinded sister-pair verdicts |
 | `fig1_picks.json` | example cells for Fig 1: {line: {phase: [[source_line, obj_uid], ...]}} |
 | `fields_index.csv` | field list; paths relative to each experiment folder (no local paths) |
-| `qc_image_stats.csv` | image QC statistics (used when raw images are absent) |
+| `qc_image_stats.csv` | image QC statistics (used when processed images (EDF projections) are absent) |
 
 Label codes: 0 interphase, 1 prophase, 2 metaphase, 3 anaphase, 4 telophase,
 8 debris, 9 unscorable. `obj_uid` is unique only within one cell line.
