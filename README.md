@@ -54,7 +54,7 @@ record. `data/nuclei_paired.parquet` is the HCT116 subset of the original
 object table.
 
 ## Data
-- Raw images: Zenodo, DOI `10.5281/zenodo.24762108`
+- Processed images (EDF projections): Zenodo, DOI `10.5281/zenodo.24762108`
 - This repository, archived version: Zenodo, DOI `10.5281/zenodo.YYYYYYY` (to be added)
 
 ## License
