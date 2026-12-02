@@ -55,7 +55,7 @@ object table.
 
 ## Data
 - Processed images (EDF projections): Zenodo, DOI `10.5281/zenodo.24762108`
-- This repository, archived version: Zenodo, DOI `10.5281/zenodo.YYYYYYY` (to be added)
+- This repository, archived version: Zenodo, DOI `[10.5281/zenodo.24763048`
 
 ## License
 Code: MIT (see `LICENSE`). Data, labels and figures: CC BY 4.0.
