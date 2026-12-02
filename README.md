@@ -30,9 +30,9 @@ conda env create -f environment.yml
 conda activate mitotic-index
 jupyter lab Mitotic_index_analysis.ipynb    # Kernel > Restart & Run All
 ```
-- **Without raw images (default):** everything from the object tables onward
+- **Without processed images (EDF projections) (default):** everything from the object tables onward
   runs from the files in `data/`. Steps that need pixels are skipped.
-- **With raw images:** download the image record (see Data), unpack it, and set
+- **With processed images (EDF projections):** download the image record (see Data), unpack it, and set
   the environment variable `MI_DATA_ROOT` to the folder that contains the two
   experiment folders (`*_MitoticIndex_BF_Hoechst`, `*_MitoticIndex_BF_Hoechst_Redo`).
 
@@ -54,7 +54,7 @@ record. `data/nuclei_paired.parquet` is the HCT116 subset of the original
 object table.
 
 ## Data
-- Raw images: Zenodo, DOI `10.5281/zenodo.XXXXXXX` (to be added)
+- Raw images: Zenodo, DOI `10.5281/zenodo.24762108`
 - This repository, archived version: Zenodo, DOI `10.5281/zenodo.YYYYYYY` (to be added)
 
 ## License
